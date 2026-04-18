@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Form Page</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="title-box">
+        <h1>Baking Preferences Form</h1>
+    </div>
+
+    <div class="mynav">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <section>
+        <h2>Tell Me About Your Baking Style</h2>
+
+        <form>
+
+            <fieldset>
+                <legend>Personal Info</legend>
+
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+
+                <label for="dessert">Favorite Dessert:</label><br>
+                <input type="text" id="dessert" name="dessert"><br>
+
+                <label for="flavor">Favorite Flavor:</label><br>
+                <input type="text" id="flavor" name="flavor"><br>
+
+                <label for="bake">How often do you bake?</label><br>
+                <select id="bake" name="bake">
+                    <option>Every day</option>
+                    <option>Weekly</option>
+                    <option>Sometimes</option>
+                    <option>Rarely</option>
+                </select><br>
+
+                <label for="comments">Comments:</label><br>
+                <textarea id="comments" name="comments"></textarea>
+            </fieldset>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </section>
+
+</div>
+
+</body>
+</html>
